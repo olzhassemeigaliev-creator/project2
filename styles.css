@@ -1,0 +1,568 @@
+ @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            body {
+                background-color: var(--dollar-offwhite) !important;
+            }
+
+            /* Чтобы всё влезло на один лист А4 */
+            .resume-container {
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+        }
+
+
+        :root {
+            --dollar-green: rgb(11, 85, 117);
+            --dollar-green-dark: #dd7d07;
+            --dollar-cream: #d8f3f5;
+            --dollar-offwhite: #e8e4d9;
+            --dollar-black: #1c1c1c;
+            --dollar-gold: #e75e0a;
+            --accent-blue: #2091a5;
+        }
+
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto Slab', serif;
+            background-color: var(--dollar-offwhite);
+            color: var(rgb(244, 60, 18));
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .tech-background {
+            display: none;
+            /* Фон не нужен на печати */
+        }
+
+        .name-title h1 {
+    font-size: 71px !important;   
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(247, 82, 5);
+  
+   
+}
+
+        .resume-container {
+            width: 210mm; 
+            max-width: 100%;
+            padding: 10mm;
+            margin: 0 auto;
+            background-color: var(--dollar-cream);
+            border: 2px solid var(--dollar-black);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+      
+  
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+            background-color: var(--dollar-green);
+            color: var(--dollar-cream);
+            padding: 20px;
+            border-bottom: 4px solid var(--dollar-black);
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .photo-frame {
+            width: 150px;
+            height: 150px;
+            border: 3px solid var(--dollar-gold);
+            background-color: white;
+            padding: 3px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .name-title h1 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 42px;
+            margin: 0;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .name-title p {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        .name-title .location {
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .header-right {
+            padding-left: 30px;
+            border-left: 2px dashed var(--dollar-cream);
+        }
+
+        .header-right h2 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 28px;
+            margin-top: 0;
+            border-bottom: 2px solid var(--dollar-gold);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        .header-right {
+            flex: 1;
+            min-width: 280px;
+            padding: 20px;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        
+        .header-right p {
+            font-size: 13px;
+            line-height: 1.4;
+            margin-bottom: 8px;
+            word-break: break-all;
+        }
+
+        .header-right strong {
+            color: var(--dollar-gold);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+
+        .left-column,
+        .right-column {
+            padding: 25px;
+        }
+
+        .left-column {
+            border-right: 1px solid var(--dollar-offwhite);
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 24px;
+            color: var(--dollar-cream);
+            background-color: var(--accent-blue);
+            padding: 5px 15px;
+            margin-bottom: 15px;
+            display: inline-block;
+            border-left: 5px solid var(--dollar-gold);
+        }
+
+        .job-item,
+        .edu-item {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 3px solid var(--dollar-green-dark);
+        }
+
+        .job-item h4,
+        .edu-item h4 {
+            margin: 0;
+            font-size: 18px;
+            color: var(--accent-blue);
+        }
+
+        .job-item .company,
+        .edu-item .institution {
+            font-style: italic;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .job-item p,
+        .edu-item p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+        }
+
+        .skills-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .skill-tag {
+            background-color: var(--dollar-green);
+            color: var(--dollar-cream);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-family: 'Roboto Slab', serif;
+            border: 1px solid var(--dollar-green-dark);
+        }
+
+        .qualities-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .qualities-list li {
+            background: var(--dollar-offwhite);
+            padding: 8px;
+            border-radius: 4px;
+            border-left: 3px solid var(--dollar-gold);
+        }
+
+        .qualities-list li::before {
+            content: '✔';
+            color: var(--dollar-green-dark);
+            margin-right: 8px;
+        }
+
+        /* --- СТИЛИ ДЛЯ ПЕЧАТИ --- */
+        @media print {
+            body {
+                margin: 0;
+                background: white;
+            }
+
+            .resume-container {
+                width: 210mm;
+                min-height: 297mm;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                border: none;
+                background: white;
+            }
+
+            .header {
+                background: white;
+                color: black;
+                border-bottom: 2px solid black;
+            }
+
+            .photo-frame {
+                border-color: black;
+            }
+
+            .name-title h1 {
+                text-shadow: none;
+            }
+
+            .header-right {
+                border-left: 2px dashed black;
+            }
+
+            .header-right strong {
+                color: black;
+            }
+
+            .section-title {
+                background: #f0f0f0;
+                color: black;
+                border-left: 5px solid black;
+            }
+
+            .job-item h4,
+            .edu-item h4 {
+                color: black;
+            }
+
+            .job-item,
+            .edu-item {
+                border-left: 3px solid black;
+            }
+
+            .skill-tag {
+                background: #e0e0e0;
+                color: black;
+                border: 1px solid black;
+            }
+
+            .qualities-list {
+                display: flex;
+                flex-wrap: wrap;
+                list-style: none;
+                padding: 0;
+                gap: 10px;
+            }
+
+            .qualities-list li {
+                flex: 1 1 calc(50% - 10px);
+                min-width: 140 px;
+                background: #f8f8f8;
+                border-left: 3px solid black;
+                box-sizing: border-box;
+            }
+
+            .qualities-list li::before {
+                color: black;
+            }
+
+            .main-content {
+                display: block;
+                /* В одну колонку */
+            }
+
+            .left-column,
+            .right-column {
+                width: 100%;
+                padding: 15px;
+                border: none;
+                page-break-inside: avoid;
+                /* Избегать разрыва блока */
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+/* Основные стили для компьютера */
+.container {
+    display: flex; /* если используете flex */
+}
+
+/* Стили для мобильных устройств */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* блоки встанут в колонку */
+    }
+
+    .left-side, .right-side {
+        width: 100%; /* каждый блок займет всю ширину экрана */
+        padding: 10px;
+    }
+
+    .contacts-block {
+        border-left: none; /* убираем разделительную линию, если она мешает */
+        border-top: 1px dashed #ccc; /* можно добавить линию сверху */
+    }
+}
+
+
+
+    @media print {
+    @page {
+        size: A4;
+        margin: 0; /* Убираем системные поля самого принтера */
+    }
+    
+    body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        background-color: white !important;
+    }
+
+    .resume-container {
+        width: 210mm;
+        height: 297mm; /* Высота листа А4 */
+        margin: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    /* Принудительно включаем фон для цветных блоков */
+    header, .header, .blue-section, [style*="background-color"] {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
+/* Адаптация для мобильных устройств */
+@media screen and (max-width: 768px) {
+    /* Главный контейнер шапки переключаем в режим колонки */
+    .header {
+        display: flex;
+        flex-direction: column !important;
+        height: auto !important; /* Убираем фиксированную высоту */
+    }
+
+    /* Делаем левую и правую части на всю ширину */
+    .header-left, 
+    .header-right {
+        width: 100% !important;
+        padding: 20px !important;
+        box-sizing: border-box; /* Чтобы отступы не раздували блоки */
+    }
+
+    /* Убираем вертикальную линию между блоками */
+    .header-right {
+        border-left: none !important;
+        border-top: 1px dashed #ffffff; /* Добавляем разделитель сверху */
+    }
+
+    /* Уменьшаем шрифт заголовка, чтобы имя не вылезало за экран */
+    .name-title h1 {
+        font-size: 22px !important;
+        word-wrap: break-word;
+    }
+
+    /* Чтобы длинные email не ломали верстку */
+    .header-right p {
+        word-break: break-all;
+        font-size: 14px;
+    }
+}
+
+/* Также добавим для основного контента под шапкой */
+@media screen and (max-width: 768px) {
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .left-column {
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .qualities-list li {
+        flex: 1 1 100%; /* На телефоне каждое качество на всю ширину */
+    }
+}
+
+/* Специально для мобильной версии списка качеств */
+@media screen and (max-width: 600px) {
+    .qualities-list {
+        display: block !important; /* Убираем колонки, если они были */
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    .qualities-list li {
+        display: block !important; /* Заставляем каждый элемент занять всю строку */
+        width: 100% !important;
+        margin-bottom: 10px !important;
+        box-sizing: border-box; /* Чтобы отступы не распирали блок */
+    }
+}
+
+/* Блокировщик на весь экран */
+#lock-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(236, 76, 13, 0.9); /* Темный фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Поверх всего */
+}
+
+/* Стиль формы */
+.login-box {
+    background: rgb(164, 211, 221);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,255,0,0.2);
+}
+
+.login-box h2 {
+    color: rgba(13, 91, 236, 0.9);
+}
+
+.login-box p {
+    color: rgba(13, 91, 236, 0.9);
+    font-weight: bold;
+}
+
+.login-box button {
+    background-color:  rgb(164, 211, 221);
+    color: rgba(13, 91, 236, 0.9);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: poiner;
+    font-weight: bold;
+}
+
+.login-box button:hover {
+    background-color: rgb(164, 211, 221);
+}
+
+.login-box input {
+    border: 2px solid  rgba(13, 91, 236, 0.9);
+    color: rgba(13, 91, 236, 0.9);
+    padding: 7px;
+    border-radius: 15px;
+    outline: none;
+}
+
+.login-box
+input::placeholder {
+    color: rgba(13, 91, 236, 0.9);
+}
+
+/* Эффект размытия для контента (по желанию) */
+.blurred {
+    filter: blur(8px);
+    pointer-events: none; /* Запрещает клики */
+}
+
+/* Чтобы нельзя было листать, пока закрыто */
+body.locked {
+    overflow: hidden;
+}
+
+/* Убедись, что у этого класса есть position: relative */
+.resume-container {
+    position: relative;
+    width: 100%;
+}
+
+.login-hint {
+    position: absolute;
+    top: 30px;        /* Отступ сверху */
+    right: 50px;      /* Отступ справа — регулируй это число, чтобы попасть в пустую зону */
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px 15px;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1001;    /* Чтобы было поверх фона */
+}
+
+.login-hint p {
+    margin: 5px 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+}
+
+.blue-text {
+    color: #007bff;
+    font-weight: bold;
+}
