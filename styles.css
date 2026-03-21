@@ -6,15 +6,25 @@
 
             body {
                 background-color: var(--dollar-offwhite) !important;
+                
             }
 
-            /* Чтобы всё влезло на один лист А4 */
+          
             .resume-container {
-                width: 100% !important;
-                margin: 0 !important;
-                padding: 0 !important;
+                display: flex;
+                flex-direction: column; 
+                align-items: center;    
+                width: 100%;
+                min-height: 100vh;
+                overflow-y: visible !important;
+                justify-content: center; 
+                text-align: center;     
+                width: 100%;           
+            }               
+               
+
             }
-        }
+      
 
 
         :root {
@@ -64,8 +74,63 @@
             position: relative;
             overflow: hidden;
             box-sizing: border-box;
+            position: relative; 
         }
-      
+
+       
+
+.top-datetime {
+    display: flex;
+    flex-direction: column; /* Ставит элементы в колонку */
+    align-items: flex-start; /* Выравнивает их по левому краю (к фото) */
+    justify-content: center; /* Центрирует по вертикали относительно фото */
+    padding-left: 15px; /* Отступ от фотографии */
+}
+
+.top-datetime p {
+    margin: 2px 0; /* Небольшой зазор между датой и временем */
+    text-align: left; /* Текст внутри параграфа прижат влево */
+     color: rgba(236, 76, 13, 0.9) !important;
+     font-family: 'Roboto Slab', serif;
+ font-weight: bold;
+    font-size: 18px;
+    display: block; 
+    text-align: right;
+
+}
+ 
+
+
+
+
+
+/* Добавляем текст перед датой */
+#current-date::before {
+    content: "Дата: ";
+    font-size: 0.9em; /* Можно сделать чуть меньше основного текста */
+    opacity: 0.8;
+}
+
+/* Добавляем текст перед временем */
+#current-time::before {
+    content: "Время: ";
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+
+.header-row {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important; 
+    justify-content: flex-start !important; 
+    gap: 20px;
+    align-items: center !important; 
+    width: 100% !important;
+    padding:  20px !important;
+}
+
+    
   
         .header {
             display: flex;
@@ -83,6 +148,7 @@
             gap: 25px;
         }
 
+        
         .photo-frame {
             width: 150px;
             height: 150px;
@@ -197,35 +263,49 @@
         }
 
         .job-item .company,
-        .edu-item .institution {
+        .edu-item .institution
+        .job-item p:nth-of-type(1){
             font-style: italic;
             color: #555;
             font-size: 14px;
         }
+
+        .company {
+    font-style: italic !important; /* Делает текст наклонным */
+    color: #555 !important;        /* Делает текст серым */
+    font-size: 14px !important;    /* Устанавливает размер как у адреса */
+    display: block;                /* Гарантирует, что строка будет цельной */
+}
 
         .job-item p,
         .edu-item p {
             margin: 5px 0 0 0;
             font-size: 14px;
         }
+.skill-cloud {
+    display: flex;       /* Включаем гибкий контейнер */
+    flex-wrap: wrap;     /* Позволяем карточкам переноситься на новую строку */
+    gap: 10px;           /* Одинаковое расстояние МЕЖДУ всеми ячейками (и сбоку, и снизу) */
+    padding: 0;          /* Убираем лишние внутренние отступы, если они есть */
+}
 
-        .skills-cloud {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 10px;
-        }
 
-        .skill-tag {
-            background-color: var(--dollar-green);
-            color: var(--dollar-cream);
-            padding: 4px 10px;
-            border-radius: 4px;
-            font-size: 13px;
-            font-family: 'Roboto Slab', serif;
-            border: 1px solid var(--dollar-green-dark);
-        }
+  
 
+.skill-tag {
+    background-color: var(--dollar-green);
+    color: white; 
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-family: 'Roboto Slab', serif;
+    border: 1px solid var(--dollar-green-dark);
+    display: inline-block; 
+  
+}
+
+
+  
         .qualities-list {
             list-style: none;
             padding: 0;
@@ -346,6 +426,12 @@
                 page-break-inside: avoid;
             }
         }
+
+.section strong {
+    color:  rgba(236, 76, 13, 0.9);
+    font-weight: bold;
+}
+
 /* Основные стили для компьютера */
 .container {
     display: flex; /* если используете flex */
@@ -481,13 +567,60 @@
     z-index: 9999; /* Поверх всего */
 }
 
-/* Стиль формы */
-.login-box {
+Стиль формы */
+ .login-box {
+    
     background: rgb(164, 211, 221);
+    width: 600px;
+    margin: 0 auto;
     padding: 30px;
     border-radius: 10px;
     text-align: center;
-    box-shadow: 0 0 20px rgba(0,255,0,0.2);
+ 
+} 
+
+.login-box {
+    /* Эти 3 строки выравнивают всё содержимое строго по центру */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+
+    /* Внутренние отступы от бортов, чтобы текст не прилипал к краям */
+    padding: 40px 20px; 
+    
+    /* Ширина и автоматические отступы снаружи для центровки самого окна */
+    width: 90%;
+    max-width: 450px;
+    margin: 0 auto;
+    
+    background-color: #add8e6;
+    border-radius: 15px;
+    box-sizing: border-box; /* Чтобы padding не раздувал ширину */
+}
+
+/* Настраиваем инпуты, чтобы они были по центру */
+.login-box input {
+    width: 100%;
+    max-width: 300px; /* Ограничиваем ширину, чтобы не были слишком длинными */
+    margin: 10px 0;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid #007bff;
+    text-align: left; /* Текст внутри инпута слева, но сам инпут в центре */
+    box-sizing: border-box;
+}
+
+/* Кнопка */
+.login-box button, .unlock-button {
+    width: 100%;
+    max-width: 300px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
 }
 
 .login-box h2 {
@@ -500,11 +633,12 @@
 }
 
 .login-box button {
-    background-color:  rgb(164, 211, 221);
-    color: rgba(13, 91, 236, 0.9);
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
+    background-color:   #007bff;
+    color:white;
+    
+    border: 2px solid;
+    padding: 12px 20px ;
+    border-radius: 25px;
     cursor: poiner;
     font-weight: bold;
 }
@@ -566,3 +700,143 @@ body.locked {
     color: #007bff;
     font-weight: bold;
 }
+
+
+
+    .login-box h2, 
+    .login-box p, 
+    .login-box label {
+        text-align: center;
+        margin-left: 0;
+        margin-right: 0;
+        width: 100%;
+    }
+
+    /* Делаем инпуты и кнопку одинаковыми по ширине */
+    .login-box input, 
+    .login-box button {
+        width: 100%;           /* Растягиваем на всю ширину внутри .login-box */
+        max-width: 280px;      /* Ограничиваем, чтобы не были слишком длинными */
+        margin: 10px 0 !important; 
+        display: block;
+    }
+
+@media (max-width: 768px) {
+    /* Контейнер, который закрывает весь экран (затемнение) */
+    #lock-screen {
+        display: flex;
+        justify-content: center; /* Центр по горизонтали */
+        align-items: center;     /* Центр по вертикали */
+        position: fixed;         /* Фиксируем, чтобы не дергалось при скролле */
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 9999;
+        background:  rgba(236, 76, 13, 0.9); /* Темный фон */
+    }
+}
+    /* Само голубое окошко */
+    .login-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;    /* Центрируем содержимое внутри */
+        width: 85%;             /* Оптимальная ширина для телефона */
+        max-width: 320px;       /* Чтобы не было слишком широким */
+        padding: 30px 20px;
+        margin: 0;              /* Сбрасываем лишние отступы */
+        box-sizing: border-box;
+        border-radius: 20px;
+    }
+
+   
+
+@media (max-width: 768px) {
+    .login-box input, .login-box button {
+        width: 100% !important;
+        max-width: 260px;
+        /* ИЗМЕНИТЕ ЭТУ СТРОКУ: */
+        margin: 10px auto !important; 
+        display: block; /* Важно, чтобы auto сработал */
+        text-align: center;
+    }
+}
+
+.login-box h2, 
+.login-box p {
+    width: 100%;             /* Текст занимает всю ширину контейнера */
+    word-wrap: break-word;   /* Разрывать длинные слова, если не влезают */
+    overflow-wrap: break-word;
+    white-space: normal;     /* Позволять тексту переноситься на новую строку */
+    margin-left: 0;          /* Убираем лишние отступы, которые могут толкать текст */
+    margin-right: 0;
+    padding: 0 5px;          /* Небольшой защитный отступ от краев */
+}
+
+@media (max-width: 768px) {
+    /* 1. Сбрасываем всё лишнее у главного контейнера */
+    .resume-container, 
+    .main-content, 
+    .login-box {
+        width: 100% !important;
+        max-width: 100vw !important; /* Строго ширина экрана */
+        margin: 0 !important;
+        padding: 15px !important;
+        left: 0 !important;
+        position: relative !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 2. Убираем фиксированную ширину у внутренних карточек */
+    .experience-section, 
+    .education-section, 
+    .salary-box,
+    section, 
+    div {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 3. Лечим заголовки и текст (чтобы не лезли в одну строку) */
+    h1, h2, h3, p, span {
+        white-space: normal !important; /* Разрешить перенос */
+        word-wrap: break-word !important;
+        overflow-wrap: break-word !important;
+        font-size: 0.9rem !important; /* Чуть уменьшим шрифт */
+    }
+
+    /* 4. Если даты или доп. инфо улетают вправо */
+    .date-range, 
+    .right-column, 
+    .info-meta {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        text-align: left !important;
+        margin-top: 5px !important;
+    }
+}
+
+html, body {
+    overflow: auto !important;
+    height: auto !important;
+    position: relative !important;
+}
+
+
+/* Создаем новый стиль (класс) */
+.orange-subtitle {
+    color: #ff8c00 !important; /* Насыщенный оранжевый */
+    font-size: 18px;           /* Одинаковый размер для всех */
+    font-weight: bold;         /* Жирный шрифт */
+    display: block;            /* Чтобы текст всегда был с новой строки */
+    margin-top: 15px;          /* Отступ сверху */
+    margin-bottom: 5px;        /* Отступ до текста снизу */
+}
+
+
+
+

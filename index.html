@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    
 </head>
 
 <body>
@@ -20,37 +20,49 @@
 
     <div class="tech-background"></div>
     <div class="resume-container">
+    <div class="header-row">
 
+   
 
         <div class="photo-frame">
             <!-- ЗАМЕНИТЕ URL НА ВАШЕ ФОТО -->
             <img src="Photo/12345.jpeg" alt="Моё фото" class="resume-photo">
         </div>
-
+       <div class="top-datetime">
+    <p id="current-date">1.03.2026 г.</p>
+    <p id="current-time">07:40</p>
+</div>
+    </div> </div>
         <div id="lock-screen">
 
-            <div class="login-box">
-                <p>Логин: <span class="blue-text">Olzhas</span></p>
-                <p>Пароль: <span class="blue-text">1234567</span></p>
-                <h2>Доступ ограничен</h2>
-                <p>Введите данные для просмотра резюме</p>
-                <input type="text" id="username" placeholder="Логин">
-                <input type="password" id="userpass" placeholder="Пароль">
-                <button onclick="checkAccess()">Разблокировать</button>
-                <p id="error-msg" style="color: rgba(236, 76, 13, 0.9); display: none;">Неверный логин или пароль!</p>
-            </div>
+    <div class="login-box">
+        <p>Логин: <span class="blue-text">Olzhas</span></p>
+        <p>Пароль: <span class="blue-text">1234567</span></p>
+        <h2>Доступ ограничен</h2>
+        <p>Введите данные для просмотра резюме</p>
+
+        <div class="login-form-row">
+            <input type="text" id="username" placeholder="Логин">
+            <input type="password" id="userpass" placeholder="Пароль">
+            <button id="unlock-btn">Разблокировать</button>
         </div>
+
+        <p id="error-msg" style="color: rgba(236, 76, 13, 0.9); display: none;">Попробуте еще раз, пароль не верный!</p>
+    </div>
+</div>
+     
 
         <div id="resume-content" class="blurred">
 
         </div>
 
         <div class="name-title">
-            <h1>Резюме</h1>
+           
             <header class="header">
                 <div class="header-left">
 
                     <div class="name-title">
+                        <h1>Резюме</h1>
                         <h1>Семейгалиев Олжас Казбекович</h1>
                         <p>Юрист | Провизор фармацевт | Программист | Водитель</p>
                         <p class="location">Страна: Казахстан, г. Алматы, район Алмалинский</p>
@@ -58,6 +70,9 @@
                     </div>
                 </div>
                 <div class="header-right">
+                      
+    
+   
                     <h2>Контакты</h2>
                     <p><strong>Моб. телефон:</strong> +7 707 740 50 09</p>
                     <p>+7 707 490 56 16</p>
@@ -67,18 +82,19 @@
                     <p>Olzhas22011987@outlook.com</p>
                     <p>Olzhakedentransservis@mail.ru</p>
                     <p><strong>Гражданство:</strong> Казахстан</p>
-                    <p><strong>Семейное положение:</strong> холост, детей нет</p>
+                    <p><strong>Семейное положение:</strong>Холост, детей нет</p>
                     <p><strong>Желаемая зарплата:</strong> 350 000 тг. - 450 000 тг.</p>
-                    <p><strong>Занятость:</strong> полная занятость, полный</p>
+                    <p>Договорная</p>
+                    <p><strong>Занятость:</strong>Полная занятость, полный</p>
                     <p>день</p>
-                    <p><strong>Переезд:</strong> невозможен</p>
+                    <p><strong>Переезд:</strong>Невозможен</p>
                 </div>
             </header>
 
             <div class="main-content">
                 <div class="left-column">
                     <section class="section">
-                        <h3 class="section-title">Опыт работы</h3>
+                        <div class="section-title">Опыт работы</div>
                         <div class="job-item">
                             <h4>"Центр по недвижимости г.Алматы" (БТИ)</h4>
                             <p class="company">ул. Толе Би, 155</p>
@@ -87,85 +103,95 @@
                         </div>
                         <div class="job-item">
                             <h4>АО "Кедентранссервис"</h4>
-                            <p class="company">Должность: главный юрист</p>
+                            <p class="orange-subtitle">Должность:</p><p>Главный юрист.</p>
                         </div>
                         <div class="job-item">
                             <h4>АО "Казахвзрывпром"</h4>
-                            <p class="company">Должность: главный юрист</p>
+                            <p class="orange-subtitle">Должность:</p><p>Главный юрист.</p>
                         </div>
                         <div class="job-item">
                             <h4>Фармацевтическая компания "Элиас"</h4>
-                            <p class="company">Должность: торговый медицинский представитель</p>
+                            <p class="orange-subtitle">Должность:</p><p>Торговый медицинский представител.</p>
                         </div>
                         <div class="job-item">
                             <h4>АО "Тур Сад"</h4>
-                            <p class="company">Должность: оператор отдела продаж, сборщик медикаментов</p>
+                            <p class="orange-subtitle">Должность:</p><p>Оператор отдела продаж, сборщик медикаментов.</p>
                         </div>
                         <div class="job-item">
                             <h4>"Практика фарма"</h4>
-                            <p class="company">Должность: оператор отдела продаж, менеджер</p>
+                            <p class="orange-subtitle">Должность:</p><p>Оператор отдела продаж, менеджер.</p>
                         </div>
                         <div class="job-item">
                             <h4>ИП "Семейгалиева"</h4>
-                            <p class="company">с 2020 г. - провизор фармацевт, по 2026 г.</p>
+                            <p class="company">2017 - 2026 гг., г. Алматы</p>
+                            <p class="orange-subtitle">Должность:</p><p>Провизор фармацевт.</p>
                         </div>
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">Образование</h3>
+                        <div class="section-title">Образование</div>
                         <div class="edu-item">
                             <h4>Университет "Туран"</h4>
-                            <p class="institution">2001 - 2005 гг., г. Алматы</p>
-                            <p>Специальность: юриспруденция</p>
+                            <p class="company">2001 - 2005 гг., г. Алматы</p>
+                            <p class="orange-subtitle">Специальность:</p><p>Юриспруденция.</p>
                         </div>
                         <div class="edu-item">
                             <h4>Казахстанский национальный университет имени "Д. Кунаева"</h4>
-                            <p class="institution">2008 г.</p>
-                            <p>Специальность: юриспруденция</p>
+                            <p class="company">2008 г., Алматы.</p>
+                            <p class="orange-subtitle">Специальность:</p><p>Юриспруденция.</p>
                         </div>
                         <div class="edu-item">
                             <h4>Казахстанский медицинский университет имени С.Д. Асфендиярова</h4>
-                            <p class="institution">2017 - 2020 гг.</p>
-                            <p>Специальность: провизор - фармацевт</p>
+                            <p class="company">2017 - 2020 гг. Алматы</p>
+                            <p class="orange-subtitle">Специальность:</p><p>Провизор - фармацевт.</p>
                         </div>
                         <div class="edu-item">
                             <h4>Колледж "Хекслет"</h4>
-                            <p class="institution">с 2026 г., специальность: программист, Frontend-разработчик</p>
-                            <p>Защитил проекты: (Создал игру) Frontend игры, сопряжения с ней joypada ps4, и детальный
-                                разбор постановки игры на монетизацию, сайт для кейтеринговых заведений сети ресторанов
-                                быстрого питания TMNT - pizzas. C 2027 г. Приянял
+                            <p class="company">с 2026 г., Алматы.
+                            <p class="orange-subtitle">Cпециальность:</p><p>Программист, frontend-разработчик,</p>
+                            <p>(Защитил проекты: (cоздал игру) frontend игры, сопряжения с ней joypada ps4, и детальный
+                                разбор постановки игры на монетизацию).
+                                <p>(Cайт для кейтеринговых заведений сети ресторанов
+                                быстрого питания TMNT - pizzas).
+                               <p class="company">c 2027 г., г.Алматы.</p><p>принял
                                 собственное решение о переводе в другой ВУЗ, в связи затруднением оплаты за учебу в
-                                колледже.</p>
+                                колледжe.</p>
                         </div>
                         <div class="edu-item">
                             <h4>Университет "Синергия" (МТИ, МИТУ)</h4>
-                            <p class="institution">с 2027 г., заочное отделение</p>
-                            <p>Факультет: Математическое обеспечение и администрирование информационных систем,
+                            <p class="company">с 2027 г., г.Алматы.</p><p>принят на заочное отделение,
+                            факультета: Математическое обеспечение и администрирование информационных систем,
                                 программист
                                 Full-stack разработчик.</p>
                         </div>
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">Курсы и Секции</h3>
-                        <strong>Курсы:</strong> Школа английского языка<br>
-                        "С. Кыдырали".</p>
-                        <p> Степень повышения квалификаций GPP.</p>
+                        <div class="section-title">Курсы и Секции</div>
 
-                        <p><strong>Спортивные секции:</strong> Карате-до клуб "Сакура".<br>
-                        <p>Cекция плавания (РГУ "РШИКОР").<br>
-                        <p>Cекция вольной борьбы (СК ДЮСТШ №5 "Аманат").</p>
-                    </section>
-                </div>
+                        <p class="orange-subtitle">Курсы:</p>
+                        <br>Школа английского языка 
+                        <p>С.Кыдырали, Saya Education.</p>
+                        <p class="orange-subtitle">Документ:</p>
+                        <p>GPP (Good Pharmacy Practice) международный стандарт, который внедряется в аптеках Казахстана для обеспечения качества фармацевтических услуг и повышения доверия клиентов.</p>
+
+                        <p class="orange-subtitle">Спортивные секции:</p>
+                        Карате-до клуб "Сакура".<br></br>
+                        Секция плавания (РГУ "РШИКОР").<br>
+                       </br>
+                        Секция вольной борьбы (СК ДЮСТШ №5 "Аманат").</p>
+                        </section>
+                                   </div>
 
                 <div class="right-column">
                     <section class="section">
-                        <h3 class="section-title">Достижения</h3>
-                        <p><strong>Чемпион Казахстана по Карате-до.</strong></p>
-                    </section>
+                       <div class="section-title">Достижения</div>
+                       <p class="orange-subtitle">Чемпион Казахстана по Карате-до.</p>
+                       <section class="section"></section>
+                       <div class="section-title">Хобби</div>
 
-                    <section class="section">
-                        <h3 class="section-title">Хобби</h3>
+                   
+                      
                         <p>Рисование, программирование, разработка и создание интернет-сайтов, работа с Kali-Linux,
                             тестирование в сфере кибербезопасности, бег, футбол, компьютерные игры, чтение книг,
                             изучение
@@ -176,7 +202,7 @@
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">О себе</h3>
+                        <div class="section-title">О себе</div>
                         <p>Люблю детей, приверженец религии "Ислам". Холост. Люблю проводить время со своими родителями.
                             Быстро обучаюсь, люблю моду, чистоту и порядок. Не имею вредных привычек. Могу использовать
                             индивидуальный подход в трудной ситуации, выполню работу самостоятельно, принимаю решения
@@ -184,27 +210,22 @@
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">Языки</h3>
-                        <p><strong>Казахский:</strong> профессиональный, родной.</p>
-                        <p><strong>Русский:</strong> профессиональный, официальный межнациональный.</p>
-                        <p><strong>Английский:</strong> школа английского языка С. Кыдырали, разговорный
+                        <div class="section-title">Языки</div>
+                        <p class="orange-subtitle">Казахский:</p> <p>Профессиональный, родной.</p>
+                        <p class="orange-subtitle">Русский:</p><p>Профессиональный, официальный межнациональный.</p>
+                        <p class="orange-subtitle">Английский:</p><p>Школа английского языка С. Кыдырали, разговорный
                             межнациональный.
                         </p>
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">Навыки</h3>
-                        <div class="skills-cloud">
+                        <div class="section-title">Навыки</div>
+                        <div class="skill-cloud">
                             <span class="skill-tag">JS</span><span class="skill-tag">Python</span><span
                                 class="skill-tag">C#</span><span class="skill-tag">Windows Form</span><span
                                 class="skill-tag">MySQL</span><span class="skill-tag">HTML</span><span
-                                class="skill-tag">CSS</span><span class="skill-tag">Gemini</span><span
-                                class="skill-tag">Docker</span><span class="skill-tag">GitHub</span><span
-                                class="skill-tag">Jest</span><span class="skill-tag">Angular</span><span
-                                class="skill-tag">Vue</span><span class="skill-tag">Nuxt</span><span
-                                class="skill-tag">React</span><span class="skill-tag">TS</span><span
-                                class="skill-tag">Gulp</span><span class="skill-tag">Node.js</span><span
-                                class="skill-tag">NPM</span><span class="skill-tag">WordPress</span><span
+                                class="skill-tag">CSS</span><span class="skill-tag">Gemini</span><span class="skill-tag">GitHub</span><span
+                                class="skill-tag">Node.js</span><span
                                 class="skill-tag">Linux</span><span class="skill-tag">Windows</span><span
                                 class="skill-tag">Kali Linux</span><span class="skill-tag">Excel</span><span
                                 class="skill-tag">Word</span><span class="skill-tag">PDF</span><span
@@ -213,20 +234,30 @@
                                 class="skill-tag">Yandex</span><span class="skill-tag">Edge</span><span
                                 class="skill-tag">Opera</span><span class="skill-tag">Firefox</span><span
                                 class="skill-tag">Z.ai</span><span class="skill-tag">Colab</span><span
-                                class="skill-tag">Charts</span><span class="skill-tag">Tableau</span><span
+                                class="skill-tag">Charts</span><span class="skill-tag">Tableau public</span><span
                                 class="skill-tag">OpenAI API</span><span class="skill-tag">Leonardo Ai</span><span
                                 class="skill-tag">Runway ML</span><span class="skill-tag">M365 Copilot</span><span
                                 class="skill-tag">Outlook</span><span class="skill-tag">Paint</span><span
-                                class="skill-tag">Krita</span><span class="skill-tag">Photoshop</span><span
-                                class="skill-tag">Blender</span><span class="skill-tag">VirtualBox</span><span
+                                class="skill-tag">Krita</span><span class="skill-tag">VirtualBox</span><span
+                               class="skill-tag">Godot</span>
+                        </div>
+                    </section>
+                    <section class="section">
+                        <div class="section-title">Ползователь</div>
+                        <div class="skill-cloud">
+                            <span class="skill-tag">Docker</span><span class="skill-tag">Jest</span><span 
+                                class="skill-tag">Angular</span><span class="skill-tag">Vue</span><span 
+                                class="skill-tag">Nuxt</span><span class="skill-tag">React</span><span
+                                class="skill-tag">TS</span><span class="skill-tag">Gulp</span><span 
+                                class="skill-tag">NPM</span><span class="skill-tag">WordPress</span><span
+                                class="skill-tag">Photoshop</span><span class="skill-tag">Blender</span><span 
                                 class="skill-tag">C++</span><span class="skill-tag">Autodesk Maya</span><span
-                                class="skill-tag">Rhino 3D</span><span class="skill-tag">Godot</span><span
-                                class="skill-tag">Unreal Engine</span>
+                                class="skill-tag">Maya</span><span class="skill-tag">Rhino 3D</span>
                         </div>
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">Качества</h3>
+                        <div class="section-title">Качества</div>
                         <ul class="qualities-list">
                             <li>Стрессоустойчивость</li>
                             <li>Ответственность</li>
@@ -255,13 +286,13 @@
                     </section>
 
                     <section class="section">
-                        <h3 class="section-title">Внеурочная деятельность</h3>
-                        <p>Информация по запросу.</p>
+                        <div class="section-title">Внеурочная деятельность</div>
+                        <p class="orange-subtitle">Информация по запросу.</p>
                     </section>
                 </div>
             </div>
         </div>
-
+<script src="script.js" defer></script>
 </body>
 
 </html>
